@@ -1,0 +1,14 @@
+# Local environment files
+.env
+.env.*
+!.env.example
+
+# Local API configuration
+js/config/config.local.js
+
+# Editor files
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
